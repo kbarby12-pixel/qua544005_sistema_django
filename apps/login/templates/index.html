@@ -9,10 +9,11 @@
                     <img src="{% static 'img/blackhole.png' %}" alt="logo" class="img-logo img-fluid" width="200">
                 </figure>
                 <h1 class="d-flex justify-content-center mb-5">
-                    Event Horizon
+                    Event Horizon 
                 </h1>
                 <div class="d-flex justify-content-center col-12">
                     <form method="POST">
+                        {% csrf_token %}
                         <div class="col-12">
                             <label for="username" class="form-label">
                                 Usuário:
@@ -26,13 +27,14 @@
                             <input type="password" class="form-control" name="password" required>
                         </div>
                         <div class="d-flex justify-content-center mt-5">
-                            <button type="submit" class="btn btn-success">
+                            <button type="submit" class="btn"  style="background-color: #2cce2c; color: white; border: none;">
                                 Entrar
                             </button>
                         </div>
-                    <p class="mt-3">
-                        Não possui cadastro? <a href="{% url 'novo_usuario' %}">Cadastre-se</a>.
-                    </p>
+                        <p class="mt-3">
+                            Não possui cadastro? <a href="{% url 'novo_usuario' %}">Cadastre-se</a>.
+                        </p>
+                    </form>
                 </div>
             </div>
         </div>
