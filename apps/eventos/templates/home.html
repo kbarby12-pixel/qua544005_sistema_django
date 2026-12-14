@@ -2,7 +2,7 @@
 {% block title %}Home Page{% endblock %}
 {% block content %}
     <div class="row mt-5">
-        <h1>Olá, {{ user.name }} bem vindo!</h1>
+        <h1>Olá, {{ user.username }}, bem vindo!</h1>
     </div>
     <hr>
     <div class="row mt-5">
@@ -15,6 +15,7 @@
                     {{ evento.local }} |
                     {{ evento.data_evento|date:"d/m/Y" }} |
                     {{ evento.horario }} |
+                    <a href="{% url 'alterar_evento' evento.codigo_evento %}">Alterar</a>
                 </li>
             {% empty %} 
                 <li>Nenhum Evento cadastrado.</li>
