@@ -27,7 +27,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     'localhost',
-    'https://kiria-barbara-sistema-django.onrender.com',
+    'kiria-barbara-sistema-django.onrender.com',
 ]
 
 
