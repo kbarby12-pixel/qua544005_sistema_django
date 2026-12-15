@@ -15,10 +15,11 @@
                     {{ evento.local }} |
                     {{ evento.data_evento|date:"d/m/Y" }} |
                     {{ evento.horario }} |
-                    <a href="{% url 'alterar_evento' evento.codigo_evento %}">Alterar</a>
+                    <a href="{% url 'alterar_evento' evento.codigo_evento %}">Alterar</a> |
+                    <a href="">Excluir</a>
                 </li>
-            {% empty %} 
-                <li>Nenhum Evento cadastrado.</li>
+            {% empty %}
+                <li>Nenhum evento cadastrado.</li>
             {% endfor %}
         </ul>
     </div>
